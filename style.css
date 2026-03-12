@@ -1,0 +1,172 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#e0f7fa,#f1f8ff);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:flex-start;
+padding:40px;
+}
+
+.container{
+width:100%;
+max-width:1200px;
+}
+
+header{
+text-align:center;
+margin-bottom:30px;
+}
+
+header h1{
+font-size:32px;
+margin-bottom:5px;
+}
+
+header p{
+color:#666;
+}
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-bottom:30px;
+}
+
+.card{
+padding:20px;
+border-radius:15px;
+color:white;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card i{
+font-size:22px;
+margin-bottom:10px;
+}
+
+.balance{
+background:#3f51b5;
+}
+
+.income{
+background:#2ecc71;
+}
+
+.expense{
+background:#e74c3c;
+}
+
+/* Main */
+
+.main{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+margin-bottom:30px;
+}
+
+/* Form */
+
+.form-section{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 8px 18px rgba(0,0,0,0.08);
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.form-section input,
+.form-section select{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.form-section button{
+padding:10px;
+background:#3f51b5;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.form-section button:hover{
+background:#303f9f;
+}
+
+/* Chart */
+
+.chart-section{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+/* Transactions */
+
+.transactions{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+.transactions ul{
+list-style:none;
+margin-top:10px;
+}
+
+.transactions li{
+display:flex;
+justify-content:space-between;
+padding:10px;
+border-bottom:1px solid #eee;
+align-items:center;
+}
+
+.transactions li span{
+font-weight:500;
+}
+
+.delete-btn{
+background:#e74c3c;
+border:none;
+color:white;
+padding:5px 10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.delete-btn:hover{
+background:#c0392b;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.main{
+grid-template-columns:1fr;
+}
+
+}
